@@ -1,3 +1,8 @@
-p{
-    color: aqua;
+*{
+    background-color: #18191c;
+}
+
+.logo{
+    width: 64px;
+    height: 64px;
 }
