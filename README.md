@@ -24,7 +24,7 @@ The site is built using vanilla HTML5, CSS3, and JavaScript without external CSS
 
 ### Muhammad Bilal
 - Built the inventory table in `catalog.html` (headers, rows, categories and prices)
-- Built the Campus Drop-Zones page (`dropzones.html`): meetup locations, exchange rules and trading guidelines
+- Built the Campus Drop-Zones page (`drops.html`): meetup locations, exchange rules and trading guidelines
 - Implemented the "Deal of the Day" feature (`deals.js`)
 
 ### Sarah Maryam
@@ -35,7 +35,7 @@ The site is built using vanilla HTML5, CSS3, and JavaScript without external CSS
 * **Home (`index.html`):** Store introduction, featured student listings, navigation menu and group roster.
 * **Catalog (`assets/pages/catalog.html`):** Structured inventory table with live JavaScript keyword search, category filters and price sorting.
 * **Place Order / Post Item (`assets/pages/order.html`):** Buy/sell request form with JavaScript validation and an instant confirmation receipt.
-* **Campus Drop-Zones (`assets/pages/dropzones.html`):** Safe on-campus meetup locations, exchange rules and trading guidelines.
+* **Campus Drop-Zones (`assets/pages/drops.html`):** Safe on-campus meetup locations, exchange rules and trading guidelines.
 
 ## Workflow
 - Each member works on their own branch and merges into `main` through a pull request
