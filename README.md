@@ -41,12 +41,6 @@ The site is built using vanilla HTML5, CSS3, and JavaScript without external CSS
 - Each member works on their own branch and merges into `main` through a pull request
 - Every task is tracked as an issue on the public GitHub Project Board, assigned to the responsible member
 
-## Site Pages & Features
-* **Home (`index.html`):** Store introduction, featured student listings, navigation menu, and group roster.
-* **Catalog (`assets/pages/catalog.html`):** Structured inventory table with live JavaScript keyword search, category filters, and price sorting.
-* **Place Order / Post Item (`assets/pages/order.html`):** Interactive buy/sell request form with JavaScript input validation and an instant confirmation receipt.
-* **Campus Drop-Zones (`assets/pages/drops.html`):** Safe on-campus meetup locations, exchange rules, and student trading guidelines.
-
 ## Folder Structure
 ```text
 campus-blackmarket/
