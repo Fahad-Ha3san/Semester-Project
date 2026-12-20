@@ -6,3 +6,66 @@
     width: 64px;
     height: 64px;
 }
+
+/* Order & Drop-Zones shared panes */
+.preview-pane,
+.detail-pane {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(37, 40, 46, 0.45);
+}
+
+.preview-meta-grid,
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--border-hairline);
+}
+
+.preview-meta-cell,
+.detail-cell {
+  padding: 12px;
+  border-right: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.preview-meta-cell:nth-child(2n),
+.detail-cell:nth-child(2n) {
+  border-right: none;
+}
+
+.preview-meta-cell:nth-last-child(-n+2),
+.detail-cell:nth-last-child(-n+2) {
+  border-bottom: none;
+}
+
+/* Order / Post */
+.mode-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-input);
+}
+
+.mode-btn {
+  padding: 10px 18px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.75px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 100ms ease-out, color 100ms ease-out;
+}
+
+.mode-btn-active {
+  background-color: var(--accent);
+  color: var(--on-accent);
+}
