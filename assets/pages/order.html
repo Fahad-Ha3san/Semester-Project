@@ -50,6 +50,99 @@
         </section>
 
         <div class="workspace-grid">
+
+          <form id="listing-form" class="form-pane" novalidate>
+            <div class="field-group">
+              <label for="item-name" class="field-label">Item Name</label>
+              <input id="item-name" type="text" class="field-input" placeholder="e.g. Casio fx-991EX ClassWiz" required>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="item-category" class="field-label">Category</label>
+                <select id="item-category" class="field-select">
+                  <option value="Electronics">Electronics</option>
+                  <option value="Lab Gear">Lab Gear</option>
+                  <option value="Academics">Academics</option>
+                  <option value="Snacks">Snacks</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="item-condition" class="field-label">Condition</label>
+                <select id="item-condition" class="field-select">
+                  <option value="Used (9/10)">Used (9/10)</option>
+                  <option value="Used (8/10)">Used (8/10)</option>
+                  <option value="Fair (7/10)">Fair (7/10)</option>
+                  <option value="Sealed / New">Sealed / New</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="item-price" class="field-label">Price (Rs.)</label>
+                <input id="item-price" type="number" min="0" step="50" class="field-input field-mono"
+                  placeholder="e.g. 2200" required>
+              </div>
+
+              <div class="field-group">
+                <label for="pickup-zone" class="field-label">Pickup Drop-Zone</label>
+                <select id="pickup-zone" class="field-select">
+                  <option value="Library Steps">Library Steps</option>
+                  <option value="Block-A Foyer">Block-A Foyer</option>
+                  <option value="Cafeteria Lawn">Cafeteria Lawn</option>
+                  <option value="EE Lab Corridor">EE Lab Corridor</option>
+                  <option value="Hostel-2 Gate">Hostel-2 Gate</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="student-name" class="field-label">Student Name</label>
+                <input id="student-name" type="text" class="field-input" placeholder="e.g. Fahad Hassan"
+                  autocomplete="name" required>
+              </div>
+
+              <div class="field-group">
+                <label for="student-email" class="field-label">Email Address</label>
+                <input id="student-email" type="email" class="field-input field-mono" placeholder="e.g. name@ist.edu.pk"
+                  autocomplete="email" required>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field-group">
+                <label for="roll-number" class="field-label">IST Roll Number</label>
+                <input id="roll-number" type="text" class="field-input field-mono" placeholder="e.g. 260401039"
+                  required>
+              </div>
+
+              <div class="field-group">
+                <label for="user-alias" class="field-label">Student Alias</label>
+                <input id="user-alias" type="text" class="field-input field-mono" placeholder="e.g. @fahad_2604">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="item-notes" class="field-label">Notes &amp; Specs</label>
+              <textarea id="item-notes" class="field-textarea"
+              placeholder="Slide cover included, fresh battery, available between 11:00–14:00."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" id="submit-btn" class="btn btn-primary">Publish to Catalog</button>
+              <button type="button" id="reset-btn" class="btn btn-secondary">Clear Form</button>
+            </div>
+
+            <div id="form-error" class="error-banner" role="alert" hidden></div>
+
+            <div id="submit-banner" class="submit-banner" role="status" hidden>
+              Entry queued for IST Fall 2026 verification. Check Catalog for live listing.
+            </div>
+          </form>
+
         </div>
 
       </main>
