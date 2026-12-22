@@ -42,6 +42,78 @@
         sortSelect.addEventListener('change', updateCatalog);
     }
 
+      function initOrderPage() {
+    const form = document.getElementById('listing-form');
+    if (!form) return;
+
+    const tabPost = document.getElementById('tab-post');
+    const tabOrder = document.getElementById('tab-order');
+    const submitBtn = document.getElementById('submit-btn');
+
+    const itemName = document.getElementById('item-name');
+    const itemCategory = document.getElementById('item-category');
+    const itemCondition = document.getElementById('item-condition');
+    const itemPrice = document.getElementById('item-price');
+    const pickupZone = document.getElementById('pickup-zone');
+    const studentName = document.getElementById('student-name');
+    const studentEmail = document.getElementById('student-email');
+    const rollNumber = document.getElementById('roll-number');
+    const userAlias = document.getElementById('user-alias');
+    const itemNotes = document.getElementById('item-notes');
+
+    const previewModeTag = document.getElementById('preview-mode-tag');
+    const previewCategory = document.getElementById('preview-category');
+    const previewPrice = document.getElementById('preview-price');
+    const previewTitle = document.getElementById('preview-title');
+    const previewName = document.getElementById('preview-name');
+    const previewEmail = document.getElementById('preview-email');
+    const previewCondition = document.getElementById('preview-condition');
+    const previewZone = document.getElementById('preview-zone');
+    const previewAlias = document.getElementById('preview-alias');
+    const previewRoll = document.getElementById('preview-roll');
+    const previewNotes = document.getElementById('preview-notes');
+
+    function syncPreview() {
+      const price = parseInt(itemPrice.value, 10);
+      previewTitle.textContent = itemName.value.trim() || 'Untitled Item';
+      previewCategory.textContent = itemCategory.value.toUpperCase();
+      previewName.textContent = studentName.value.trim() || 'Student';
+      previewEmail.textContent = studentEmail.value.trim() || 'student@ist.edu.pk';
+      previewCondition.textContent = itemCondition.value;
+      previewPrice.textContent = isNaN(price) || price < 0 ? 'Rs. 0' : Rs. ${price.toLocaleString('en-US')};
+      previewZone.textContent = pickupZone.value;
+      previewAlias.textContent = userAlias.value.trim() || '@student';
+      previewRoll.textContent = rollNumber.value.trim() || '260401000';
+      previewNotes.textContent = itemNotes.value.trim() || 'No additional notes provided.';
+    }
+
+    function setMode(mode) {
+      const isPost = mode === 'post';
+      tabPost.classList.toggle('mode-btn-active', isPost);
+      tabOrder.classList.toggle('mode-btn-active', !isPost);
+      tabPost.setAttribute('aria-selected', String(isPost));
+      tabOrder.setAttribute('aria-selected', String(!isPost));
+      previewModeTag.textContent = isPost ? 'FOR SALE' : 'WANTED / ORDER';
+      submitBtn.textContent = isPost ? 'Publish to Catalog' : 'Submit Item Request';
+    }
+
+    tabPost.addEventListener('click', () => setMode('post'));
+    tabOrder.addEventListener('click', () => setMode('order'));
+
+    [itemName, itemCategory, itemCondition, itemPrice, pickupZone, studentName, studentEmail, rollNumber, userAlias, itemNotes].forEach((el) => {
+      el.addEventListener('input', syncPreview);
+      el.addEventListener('change', syncPreview);
+    });
+
+    syncPreview();
+  }
+js
+  document.addEventListener('DOMContentLoaded', () => {
+    initCatalogPage();
+    initOrderPage();
+    initDropsPage();
+  });
+
     document.addEventListener('DOMContentLoaded', () => {
         initCatalogPage();
     });
