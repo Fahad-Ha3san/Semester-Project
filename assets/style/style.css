@@ -943,3 +943,69 @@ a {
   line-height: 18px;
   color: #fca5a5;
 }
+
+@media (max-width: 900px) {
+
+  .hero-grid,
+  .hairline-grid-3,
+  .telemetry-underlay,
+  .filter-toolbar,
+  .workspace-grid,
+  .form-grid-2,
+  .zones-pane {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-left,
+  .form-pane,
+  .zones-pane {
+    border-right: none;
+    border-bottom: 1px solid var(--border-hairline);
+  }
+
+  .drop-card,
+  .member-card,
+  .filter-cell {
+    border-right: none;
+    border-bottom: 1px solid var(--border-hairline);
+  }
+
+  .drop-card:last-child,
+  .member-card:last-child,
+  .filter-cell:last-child {
+    border-bottom: none;
+  }
+
+  .zone-card {
+    border-right: none;
+  }
+
+  .zone-card:nth-last-child(-n+2) {
+    border-bottom: 1px solid var(--border-hairline);
+  }
+
+  .zone-card:last-child {
+    border-bottom: none;
+  }
+
+  .telemetry-center,
+  .telemetry-right {
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .page-shell {
+    padding: 12px 12px 72px;
+  }
+
+  .dock-inner {
+    padding: 8px 8px;
+  }
+
+  .dock-link {
+    padding: 8px 6px;
+    font-size: 11px;
+    letter-spacing: 0.02em;
+  }
+}
