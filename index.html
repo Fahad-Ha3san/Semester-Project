@@ -1,13 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="assets/style/style.css">
-    <title>Campus Blackmarket</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus 'Blackmarket' -- IST // Fall 2026</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/style/style.css">
+  <script src="assets/js/app.js" defer></script>
 </head>
+
 <body>
-    <p>Placeholder for now</p>
-    <img src="assets/images/logo.png" class="logo">
+  <div class="page-shell">
+    <div class="manifest-frame">
+      <header class="top-header">
+        <div class="brand-group">
+
+          <svg class="brand-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"
+            aria-hidden="true">
+            <circle cx="16" cy="16" r="13.5" />
+            <circle cx="16" cy="16" r="9.5" stroke-dasharray="2 2" />
+            <path d="M11 16H21M16 11V21" />
+          </svg>
+
+          <span class="brand-title">CAMPUS 'BLACKMARKET'</span>
+        </div>
+        <span class="header-meta">IST // FALL 2026</span>
+      </header>
+
+      <main class="main-content">
+        <section class="hero-grid">
+          <div class="hero-left">
+            <div class="hero-copy">
+              <div class="kicker-row">
+                <span class="kicker-square" aria-hidden="true"></span>
+                <span class="kicker-text">STUDENT-TO-STUDENT EXCHANGE</span>
+              </div>
+              <h1 class="hero-headline">Underground Deals for Broke Students.</h1>
+              <p class="hero-intro">
+                Legitimate peer-to-peer thrift and lab supply manifest for the Institute of Space Technology. Trade
+                verified scientific calculators, lab coats, past-paper bundles, electronics, and late-night rations.
+              </p>
+            </div>
+            <div class="hero-actions">
+              <a href="assets/pages/catalog.html" class="btn btn-primary">Open Catalog</a>
+              <a href="assets/pages/order.html" class="btn btn-secondary">Post / Request Item</a>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="emblem-wrap">
+              <svg class="emblem-svg" viewBox="0 0 180 180" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="square" aria-label="Campus Blackmarket emblem">
+                <circle cx="90" cy="90" r="82" />
+                <circle cx="90" cy="90" r="72" stroke-opacity="0.4" stroke-dasharray="3 3" />
+                <path d="M90 14V26M90 154V166M14 90H26M154 90H166" stroke-opacity="0.6" />
+                <g transform="translate(46, 46)">
+                  <rect x="0" y="0" width="28" height="36" rx="2" />
+                  <rect x="4" y="4" width="20" height="8" />
+                  <path d="M5 17H9M12 17H16M19 17H23M5 23H9M12 23H16M19 23H23M5 29H9M12 29H16M19 29H23" />
+                </g>
+                <g transform="translate(102, 48)">
+                  <path d="M2 6C8 4 14 5 18 8C22 5 28 4 34 6V30C28 28 22 29 18 32C14 29 8 28 2 30V6Z" />
+                  <path d="M18 8V32" />
+                  <path d="M6 12H13M6 18H13M23 12H30M23 18H30" stroke-opacity="0.7" />
+                </g>
+                <g transform="translate(46, 102)">
+                  <path d="M4 30L14 20" stroke-width="2.5" />
+                  <path d="M14 20L24 10" />
+                  <path d="M24 10L31 3" />
+                  <path d="M11 17L17 23" />
+                  <circle cx="32" cy="2" r="1.5" fill="currentColor" stroke="none" />
+                </g>
+                <g transform="translate(106, 102)">
+                  <path d="M4 28L8 30L28 10L22 4L2 24L4 28Z" />
+                  <path d="M19 7L25 13" />
+                  <path d="M2 24L0 32L8 30" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="featured-drops-heading" class="manifest-section">
+          <div class="section-header">
+            <h2 id="featured-drops-heading" class="section-title">// DROPS</h2>
+            <a href="assets/pages/catalog.html" class="section-link">View full inventory -></a>
+          </div>
+          <div class="hairline-grid-3">
+            <a href="assets/pages/catalog.html" class="drop-card">
+              <header class="drop-card-top">
+                <h3 class="item-title">Casio fx-991ES Plus</h3>
+                <span class="mono-price">Rs. 1,850</span>
+              </header>
+              <div class="drop-card-bottom">
+                <span class="mono-tag">ELECTRONICS</span>
+                <span class="mono-tag mono-tag-accent">-></span>
+              </div>
+            </a>
+            <a href="assets/pages/catalog.html" class="drop-card">
+              <header class="drop-card-top">
+                <h3 class="item-title">White Lab Coat (Medium)</h3>
+                <span class="mono-price">Rs. 900</span>
+              </header>
+              <div class="drop-card-bottom">
+                <span class="mono-tag">LAB GEAR</span>
+                <span class="mono-tag mono-tag-accent">-></span>
+              </div>
+            </a>
+            <a href="assets/pages/catalog.html" class="drop-card">
+              <header class="drop-card-top">
+                <h3 class="item-title">1st Semester Past Papers</h3>
+                <span class="mono-price">Rs. 450</span>
+              </header>
+              <div class="drop-card-bottom">
+                <span class="mono-tag">ACADEMICS</span>
+                <span class="mono-tag mono-tag-accent">-></span>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <section aria-labelledby="members-heading" class="manifest-section">
+          <div class="section-header">
+            <h2 id="members-heading" class="section-title">// TEAM</h2>
+            <span class="mono-tag">03 CONTRIBUTORS</span>
+          </div>
+          <div class="hairline-grid-3">
+            <article class="member-card">
+              <span class="mono-tag mono-tag-accent">GROUP LEADER</span>
+              <h3 class="item-title">Fahad Hassan</h3>
+              <span class="roll-number">260401039</span>
+            </article>
+            <article class="member-card">
+              <span class="mono-tag">MEMBER</span>
+              <h3 class="item-title">Muhammad Bilal</h3>
+              <span class="roll-number">260401097</span>
+            </article>
+            <article class="member-card">
+              <span class="mono-tag">MEMBER</span>
+              <h3 class="item-title">Sarah Maryam</h3>
+              <span class="roll-number">260401015</span>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="manifest-footer">
+        <span class="mono-tag">EE-109203 Applications of ICT</span>
+        <span class="mono-tag">Institute of Space Technology • Fall 2026</span>
+      </footer>
+    </div>
+  </div>
+
+  <nav aria-label="Primary Navigation" class="bottom-dock">
+    <div class="dock-inner">
+      <a href="index.html" aria-current="page" class="dock-link dock-link-active">Home</a>
+      <a href="assets/pages/catalog.html" class="dock-link">Catalog</a>
+      <a href="assets/pages/order.html" class="dock-link">Order / Post</a>
+      <a href="assets/pages/drops.html" class="dock-link">Drop-Zones</a>
+    </div>
+  </nav>
 </body>
+
 </html>
