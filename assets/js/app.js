@@ -42,13 +42,17 @@
         sortSelect.addEventListener('change', updateCatalog);
     }
 
-      function initOrderPage() {
+     
+  function initOrderPage() {
     const form = document.getElementById('listing-form');
     if (!form) return;
 
     const tabPost = document.getElementById('tab-post');
     const tabOrder = document.getElementById('tab-order');
     const submitBtn = document.getElementById('submit-btn');
+    const resetBtn = document.getElementById('reset-btn');
+    const banner = document.getElementById('submit-banner');
+    const errorBanner = document.getElementById('form-error');
 
     const itemName = document.getElementById('item-name');
     const itemCategory = document.getElementById('item-category');
@@ -87,6 +91,35 @@
       previewNotes.textContent = itemNotes.value.trim() || 'No additional notes provided.';
     }
 
+    function validateForm() {
+      const errors = [];
+      let firstInvalid = null;
+
+      function fail(input, message) {
+        errors.push(message);
+        if (!firstInvalid) firstInvalid = input;
+      }
+
+      if (!itemName.value.trim()) fail(itemName, 'Item name is required.');
+
+      const priceVal = itemPrice.value.trim();
+      if (priceVal === '' || isNaN(Number(priceVal)) || Number(priceVal) < 0) {
+        fail(itemPrice, 'Enter a valid price (0 or higher).');
+      }
+
+      if (!studentName.value.trim()) fail(studentName, 'Student name is required.');
+
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailPattern.test(studentEmail.value.trim())) {
+        fail(studentEmail, 'Enter a valid email address.');
+      }
+
+      if (!rollNumber.value.trim()) fail(rollNumber, 'IST roll number is required.');
+
+      if (firstInvalid) firstInvalid.focus();
+      return errors;
+    }
+
     function setMode(mode) {
       const isPost = mode === 'post';
       tabPost.classList.toggle('mode-btn-active', isPost);
@@ -95,6 +128,8 @@
       tabOrder.setAttribute('aria-selected', String(!isPost));
       previewModeTag.textContent = isPost ? 'FOR SALE' : 'WANTED / ORDER';
       submitBtn.textContent = isPost ? 'Publish to Catalog' : 'Submit Item Request';
+      banner.hidden = true;
+      errorBanner.hidden = true;
     }
 
     tabPost.addEventListener('click', () => setMode('post'));
@@ -103,6 +138,27 @@
     [itemName, itemCategory, itemCondition, itemPrice, pickupZone, studentName, studentEmail, rollNumber, userAlias, itemNotes].forEach((el) => {
       el.addEventListener('input', syncPreview);
       el.addEventListener('change', syncPreview);
+    });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const errors = validateForm();
+      if (errors.length > 0) {
+        banner.hidden = true;
+        errorBanner.textContent = errors.join(' ');
+        errorBanner.hidden = false;
+        return;
+      }
+      errorBanner.hidden = true;
+      banner.textContent = Confirmed for ${studentName.value.trim()} (${studentEmail.value.trim()}). Entry queued for IST Fall 2026 verification.;
+      banner.hidden = false;
+    });
+
+    resetBtn.addEventListener('click', () => {
+      form.reset();
+      banner.hidden = true;
+      errorBanner.hidden = true;
+      syncPreview();
     });
 
     syncPreview();
