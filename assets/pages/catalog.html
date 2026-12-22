@@ -46,3 +46,135 @@
         <section aria-label="Filter Inventory" class="filter-toolbar">
           <div class="filter-cell">
             <label for="search-input" class="filter-label">Search</label>
+            <input id="search-input" type="search" class="filter-input" placeholder="Calculators, lab coats, papers..."
+              autocomplete="off">
+          </div>
+
+          <div class="filter-cell">
+            <label for="category-select" class="filter-label">Category</label>
+            <select id="category-select" class="filter-select">
+              <option value="all">All Categories</option>
+              <option value="Electronics">Electronics</option>
+              <option value="Lab Gear">Lab Gear</option>
+              <option value="Academics">Academics</option>
+              <option value="Snacks">Snacks</option>
+            </select>
+          </div>
+
+          <div class="filter-cell">
+            <label for="sort-select" class="filter-label">Sort</label>
+            <select id="sort-select" class="filter-select">
+              <option value="featured">Featured Order</option>
+              <option value="asc">Price: Low to High</option>
+              <option value="desc">Price: High to Low</option>
+            </select>
+          </div>
+        </section>
+
+        <div class="table-scroll">
+          <table class="catalog-table" aria-label="Student Supply Listings">
+            <thead>
+              <tr>
+                <th scope="col">Item</th>
+                <th scope="col">Category</th>
+                <th scope="col">Condition</th>
+                <th scope="col">Seller Alias</th>
+                <th scope="col">Pickup Spot</th>
+                <th scope="col" class="col-price">Price (Rs.)</th>
+              </tr>
+            </thead>
+            <tbody id="catalog-tbody">
+              <tr data-category="Electronics" data-price="2200" data-index="0">
+                <td class="cell-item-name">Casio fx-991EX ClassWiz</td>
+                <td class="cell-category">Electronics</td>
+                <td class="cell-mono">Used (9/10)</td>
+                <td class="cell-mono">@aero_hamza</td>
+                <td class="cell-mono">Library Steps</td>
+                <td class="col-price cell-price">Rs. 2,200</td>
+              </tr>
+              <tr data-category="Electronics" data-price="1850" data-index="1">
+                <td class="cell-item-name">Casio fx-991ES Plus</td>
+                <td class="cell-category">Electronics</td>
+                <td class="cell-mono">Used (8/10)</td>
+                <td class="cell-mono">@fahad_2604</td>
+                <td class="cell-mono">Block-A Foyer</td>
+                <td class="col-price cell-price">Rs. 1,850</td>
+              </tr>
+              <tr data-category="Lab Gear" data-price="900" data-index="2">
+                <td class="cell-item-name">White Lab Coat (Medium)</td>
+                <td class="cell-category">Lab Gear</td>
+                <td class="cell-mono">Clean (9/10)</td>
+                <td class="cell-mono">@sarah_m</td>
+                <td class="cell-mono">Chem Lab Wing</td>
+                <td class="col-price cell-price">Rs. 900</td>
+              </tr>
+              <tr data-category="Academics" data-price="450" data-index="3">
+                <td class="cell-item-name">1st Semester Past Papers</td>
+                <td class="cell-category">Academics</td>
+                <td class="cell-mono">Spiral Bound</td>
+                <td class="cell-mono">@bilal_97</td>
+                <td class="cell-mono">Cafeteria Lawn</td>
+                <td class="col-price cell-price">Rs. 450</td>
+              </tr>
+              <tr data-category="Electronics" data-price="1400" data-index="4">
+                <td class="cell-item-name">Arduino Uno R3 + Breadboard</td>
+                <td class="cell-category">Electronics</td>
+                <td class="cell-mono">Tested OK</td>
+                <td class="cell-mono">@avionics_zain</td>
+                <td class="cell-mono">EE Lab Corridor</td>
+                <td class="col-price cell-price">Rs. 1,400</td>
+              </tr>
+              <tr data-category="Lab Gear" data-price="650" data-index="5">
+                <td class="cell-item-name">30W Soldering Iron + Flux</td>
+                <td class="cell-category">Lab Gear</td>
+                <td class="cell-mono">Used (8/10)</td>
+                <td class="cell-mono">@usman_mech</td>
+                <td class="cell-mono">Workshop Gate</td>
+                <td class="col-price cell-price">Rs. 650</td>
+              </tr>
+              <tr data-category="Academics" data-price="1200" data-index="6">
+                <td class="cell-item-name">Engineering Drawing Kit (Staedtler)</td>
+                <td class="cell-category">Academics</td>
+                <td class="cell-mono">Complete Set</td>
+                <td class="cell-mono">@ayesha_ce</td>
+                <td class="cell-mono">Admin Courtyard</td>
+                <td class="col-price cell-price">Rs. 1,200</td>
+              </tr>
+              <tr data-category="Snacks" data-price="250" data-index="7">
+                <td class="cell-item-name">Samyang Buldak Ramen (2x Pack)</td>
+                <td class="cell-category">Snacks</td>
+                <td class="cell-mono">Sealed</td>
+                <td class="cell-mono">@hostel_nightowl</td>
+                <td class="cell-mono">Hostel-2 Gate</td>
+                <td class="col-price cell-price">Rs. 250</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          NO MATCHING ITEMS IN MANIFEST. CLEAR FILTERS TO VIEW ALL LISTINGS.
+        </div>
+
+      </main>
+
+      <footer class="manifest-footer">
+        <span class="mono-tag">EE-109203 Applications of ICT</span>
+        <span class="mono-tag">Institute of Space Technology • Fall 2026</span>
+      </footer>
+
+    </div>
+  </div>
+
+  <nav aria-label="Primary Navigation" class="bottom-dock">
+    <div class="dock-inner">
+      <a href="../../index.html" class="dock-link">Home</a>
+      <a href="./catalog.html" aria-current="page" class="dock-link dock-link-active">Catalog</a>
+      <a href="./order.html" class="dock-link">Order / Post</a>
+      <a href="./drops.html" class="dock-link">Drop-Zones</a>
+    </div>
+  </nav>
+
+</body>
+
+</html>
