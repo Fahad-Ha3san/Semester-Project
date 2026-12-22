@@ -14,6 +14,59 @@
   --font-mono: "Spline Sans Mono", monospace;
 }
 
+.logo{
+    width: 64px;
+    height: 64px;
+}
+
+/* Order & Drop-Zones shared panes */
+.preview-pane,
+.detail-pane {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(37, 40, 46, 0.45);
+}
+
+.preview-meta-grid,
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--border-hairline);
+}
+
+.preview-meta-cell,
+.detail-cell {
+  padding: 12px;
+  border-right: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.preview-meta-cell:nth-child(2n),
+.detail-cell:nth-child(2n) {
+  border-right: none;
+}
+
+.preview-meta-cell:nth-last-child(-n+2),
+.detail-cell:nth-last-child(-n+2) {
+  border-bottom: none;
+}
+
+/* Order / Post */
+.mode-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-input);
+}
+
+.mode-btn {
+  padding: 10px 18px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
 *,
 *::before,
 *::after {
@@ -140,6 +193,36 @@ a {
   line-height: 16px;
   letter-spacing: 0.75px;
   text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 100ms ease-out, color 100ms ease-out;
+}
+
+.mode-btn-active {
+  background-color: var(--accent);
+  color: var(--on-accent);
+}
+
+.form-pane {
+  padding: 32px;
+  border-right: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field-label {
   color: var(--text-muted);
 }
 
@@ -247,6 +330,61 @@ a {
   line-height: 16px;
   letter-spacing: 0.75px;
   text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.field-input,
+.field-select,
+.field-textarea {
+  width: 100%;
+  background-color: var(--bg-input);
+  color: var(--text-primary);
+  border: 1px solid var(--border-hairline);
+  border-radius: 2px;
+  padding: 10px 14px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 20px;
+  outline: none;
+  transition: border-color 100ms ease-out;
+}
+
+.field-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.field-textarea {
+  min-height: 88px;
+  resize: vertical;
+}
+
+.field-input::placeholder,
+.field-textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.field-input:focus,
+.field-select:focus,
+.field-textarea:focus {
+  border-color: var(--accent);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+.form-actions .btn {
+  padding: 14px 24px;
+}
+
+.preview-card {
+  padding: 24px;
+  border-bottom: 1px solid var(--border-hairline);
   color: var(--text-primary);
 }
 
@@ -387,6 +525,18 @@ a {
   gap: 16px;
 }
 
+.preview-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.preview-badge {
+  padding: 4px 8px;
+  background-color: var(--accent);
+  color: var(--on-accent);
+  border-radius: 2px;
 .hero-headline {
   font-family: var(--font-display);
   font-size: 48px;
@@ -444,6 +594,46 @@ a {
   font-size: 12px;
   font-weight: 600;
   line-height: 16px;
+  text-transform: uppercase;
+}
+
+.preview-price {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.preview-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 26px;
+  color: var(--text-primary);
+}
+
+.meta-key {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.meta-val {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.preview-notes {
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-muted);
+}
+
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--text-muted);
