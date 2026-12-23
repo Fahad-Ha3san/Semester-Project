@@ -1,6 +1,6 @@
 # Campus 'Blackmarket'
 
-**Live Website:** PLACEHOLDER
+**Live Website:** https://fahad-ha3san.github.io/Semester-Project/
 
 ## Project Description
 Campus 'Blackmarket' is a dark-themed student exchange and thrift storefront built for the **EE-109203 (Applications of ICT)** semester project at the Institute of Space Technology (Fall 2026). Styled with a textured charcoal interface, the platform lets students list, browse, and request secondhand campus essentials—including scientific calculators, lab coats, past-paper bundles, electronics, and late-night snacks(and maybe some leaked papers ;) ).
