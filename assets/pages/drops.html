@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drop-Zones -- Campus 'Blackmarket' // IST Fall 2026</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../style/style.css">
+    <script src="../js/app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="page-shell">
+        <div class="manifest-frame">
+
+            <header class="top-header">
+                <div class="brand-group">
+                    <svg class="brand-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"
+                        aria-hidden="true">
+                        <circle cx="16" cy="16" r="13.5"></circle>
+                        <circle cx="16" cy="16" r="9.5" stroke-dasharray="2 2"></circle>
+                        <path d="M11 16H21M16 11V21"></path>
+                    </svg>
+                    <span class="brand-title">CAMPUS 'BLACKMARKET'</span>
+                </div>
+                <div class="header-meta">IST // FALL 2026</div>
+            </header>
+
+            <main class="main-content">
+
+                <div class="page-header-band">
+                    <div class="title-stack">
+                        <div class="kicker-row">
+                            <span class="kicker-square" aria-hidden="true"></span>
+                            <span class="kicker-text">CAMPUS PICKUP LOGISTICS</span>
+                        </div>
+                        <h1 class="page-title">IST Drop-Zones</h1>
+                    </div>
+
+                    <div class="filter-tabs" role="tablist" aria-label="Filter drop-zones by schedule">
+                        <button type="button" class="filter-tab filter-tab-active" data-filter="all"
+                            aria-selected="true">All
+                            Zones</button>
+                        <button type="button" class="filter-tab" data-filter="open"
+                            aria-selected="false">Daytime</button>
+                        <button type="button" class="filter-tab" data-filter="evening" aria-selected="false">Evening /
+                            Night</button>
+                    </div>
+                </div>
+
+                <div class="workspace-grid">
+
+                    <section class="zones-pane" aria-label="Campus pickup locations">
+                        <button type="button" class="zone-card zone-card-active" data-zone="DZ-01" data-shift="open">
+                            <div class="zone-card-top">
+                                <div class="zone-meta-row">
+                                    <span class="zone-code">DZ-01</span>
+                                    <span class="zone-status zone-status-open">OPEN NOW</span>
+                                </div>
+                                <h2 class="zone-name">Library Steps</h2>
+                                <p class="zone-desc">Main Library entrance, Best for calculators and past-paper bundles.
+                                </p>
+                            </div>
+                            <div class="zone-stats-row">
+                                <div class="stat-pair">
+                                    <span class="stat-label">Hours</span>
+                                    <span class="stat-val">08:30 – 17:30</span>
+                                </div>
+                                <div class="stat-pair">
+                                    <span class="stat-label">Active Drops</span>
+                                    <span class="stat-val">14 Items</span>
+                                </div>
+                            </div>
+                        </button>
+
+                        <button type="button" class="zone-card" data-zone="DZ-02" data-shift="open">
+                            <div class="zone-card-top">
+                                <div class="zone-meta-row">
+                                    <span class="zone-code">DZ-02</span>
+                                    <span class="zone-status zone-status-open">OPEN NOW</span>
+                                </div>
+                                <h2 class="zone-name">Raza Block Lawn</h2>
+                                <p class="zone-desc">Ideal place with open view and just dark enough at night</p>
+                            </div>
+                            <div class="zone-stats-row">
+                                <div class="stat-pair">
+                                    <span class="stat-label">Hours</span>
+                                    <span class="stat-val">08:00 – 16:30</span>
+                                </div>
+                                <div class="stat-pair">
+                                    <span class="stat-label">Active Drops</span>
+                                    <span class="stat-val">9 Items</span>
+                                </div>
+                            </div>
+                        </button>
+
+                        <button type="button" class="zone-card" data-zone="DZ-03" data-shift="evening">
+                            <div class="zone-card-top">
+                                <div class="zone-meta-row">
+                                    <span class="zone-code">DZ-03</span>
+                                    <span class="zone-status">EVENING</span>
+                                </div>
+                                <h2 class="zone-name">Mess Stairway</h2>
+                                <p class="zone-desc">Stairs infront of the mess. Make sure to keep away from the doors
+                                    and prying eyes
+                                </p>
+                            </div>
+                            <div class="zone-stats-row">
+                                <div class="stat-pair">
+                                    <span class="stat-label">Hours</span>
+                                    <span class="stat-val">09:00 – 20:00</span>
+                                </div>
+                                <div class="stat-pair">
+                                    <span class="stat-label">Active Drops</span>
+                                    <span class="stat-val">11 Items</span>
+                                </div>
+                            </div>
+                        </button>
+
+                        <button type="button" class="zone-card" data-zone="DZ-04" data-shift="evening">
+                            <div class="zone-card-top">
+                                <div class="zone-meta-row">
+                                    <span class="zone-code">DZ-04</span>
+                                    <span class="zone-status">NIGHT</span>
+                                </div>
+                                <h2 class="zone-name">Judai Chowk</h2>
+                                <p class="zone-desc">Chowk in between boys and girls hostel. Late-night handoffs for
+                                    sealed snacks,
+                                    chargers, and notes.</p>
+                            </div>
+                            <div class="zone-stats-row">
+                                <div class="stat-pair">
+                                    <span class="stat-label">Hours</span>
+                                    <span class="stat-val">18:00 – 23:30</span>
+                                </div>
+                                <div class="stat-pair">
+                                    <span class="stat-label">Active Drops</span>
+                                    <span class="stat-val">6 Items</span>
+                                </div>
+                            </div>
+                        </button>
+                    </section>
+
+                    <aside class="detail-pane" aria-label="Selected drop-zone protocol">
+                        <div class="pane-header">
+                            <span class="pane-title">SELECTED ZONE BRIEF</span>
+                            <span id="detail-code" class="pane-code">DZ-01</span>
+                        </div>
+
+                        <div class="detail-body">
+                            <h2 id="detail-name" class="detail-title">Library Steps</h2>
+
+                            <div class="detail-grid">
+                                <div class="detail-cell">
+                                    <span class="stat-label">Operating Window</span>
+                                    <span id="detail-hours" class="stat-val">08:30 – 17:30 (Mon–Fri)</span>
+                                </div>
+                                <div class="detail-cell">
+                                    <span class="stat-label">Peak Handoff</span>
+                                    <span id="detail-peak" class="stat-val">13:00 – 14:00</span>
+                                </div>
+                                <div class="detail-cell">
+                                    <span class="stat-label">Active Listings</span>
+                                    <span id="detail-count" class="stat-val">14 Items</span>
+                                </div>
+                                <div class="detail-cell">
+                                    <span class="stat-label">Typical Wait</span>
+                                    <span id="detail-wait" class="stat-val">~5 Minutes</span>
+                                </div>
+                            </div>
+
+                            <p id="detail-landmark" class="detail-landmark">
+                                Meet at the north concrete steps under the Central Library awning. Security cameras
+                                cover the main
+                                walkway; test calculators and inspect past-paper bundles on the bench before paying.
+                            </p>
+
+                            <a href="./order.html" class="btn-primary">Post Item at This Zone</a>
+                        </div>
+
+                        <div class="rules-box">
+                            <span class="pane-title">HANDOFF SAFETY PROTOCOL</span>
+                            <ul class="rules-list">
+                                <li>Meet only inside well-lit public IST campus zones during posted operating windows.
+                                </li>
+                                <li>Verify calculator functions, lab coat sizing, and page counts before handing over
+                                    PKR cash.</li>
+                                <li>Confirm the peer's Fall 2026 IST roll number and alias before arriving at the
+                                    drop-zone.</li>
+                                <li>No off-campus meetups, advance digital transfers, or non-academic items.</li>
+                            </ul>
+                        </div>
+                    </aside>
+
+                </div>
+
+            </main>
+
+            <footer class="manifest-footer">
+                <span class="mono-tag">EE-109203 Applications of ICT</span>
+                <span class="mono-tag">Institute of Space Technology • Fall 2026</span>
+            </footer>
+
+        </div>
+    </div>
+
+    <nav aria-label="Primary Navigation" class="bottom-dock">
+        <div class="dock-inner">
+            <a href="../../index.html" class="dock-link">Home</a>
+            <a href="./catalog.html" class="dock-link">Catalog</a>
+            <a href="./order.html" class="dock-link">Order / Post</a>
+            <a href="./drops.html" aria-current="page" class="dock-link dock-link-active">Drop-Zones</a>
+        </div>
+    </nav>
+
+</body>
+
+</html>
